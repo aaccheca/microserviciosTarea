@@ -1,0 +1,13 @@
+com\example\proveedor\ProveedorApplication.class
+com\example\proveedor\controller\ProveedorController.class
+com\example\proveedor\exception\ErrorDetails.class
+com\example\proveedor\exception\GlobalExceptionHandler.class
+com\example\proveedor\repository\ProveedorRepository.class
+com\example\proveedor\dto\ProveedorPatchDTO.class
+com\example\proveedor\service\ProveedorService.class
+com\example\proveedor\dto\ProveedorCreateDTO.class
+com\example\proveedor\exception\ResourceNotFoundException.class
+com\example\proveedor\entity\Proveedor.class
+com\example\proveedor\dto\ProveedorDTO.class
+com\example\proveedor\dto\ProveedorUpdateDTO.class
+com\example\proveedor\service\ProveedorServiceImpl.class
